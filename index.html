@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Pet Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🐾 Virtual Pet Simulator</h1>
+        
+        <div class="pet-container">
+            <div class="pet-name">Buddy</div>
+            <div class="pet" id="pet">
+                <div class="pet-eyes">
+                    <div class="eye"></div>
+                    <div class="eye"></div>
+                </div>
+                <div class="pet-mouth"></div>
+            </div>
+            <div class="floating-hearts" id="hearts"></div>
+            <div class="stars" id="stars"></div>
+        </div>
+
+        <div class="status-bars">
+            <div class="status-item">
+                <div class="status-label">🍎 Hunger</div>
+                <div class="status-bar">
+                    <div class="status-fill hunger-fill" id="hungerBar"></div>
+                </div>
+                <div id="hungerValue">50/100</div>
+            </div>
+            
+            <div class="status-item">
+                <div class="status-label">😊 Happiness</div>
+                <div class="status-bar">
+                    <div class="status-fill happiness-fill" id="happinessBar"></div>
+                </div>
+                <div id="happinessValue">50/100</div>
+            </div>
+            
+            <div class="status-item">
+                <div class="status-label">⚡ Energy</div>
+                <div class="status-bar">
+                    <div class="status-fill energy-fill" id="energyBar"></div>
+                </div>
+                <div id="energyValue">50/100</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn feed-btn" onclick="feedPet()">🍖 Feed</button>
+            <button class="control-btn play-btn" onclick="playWithPet()">🎾 Play</button>
+            <button class="control-btn sleep-btn" onclick="petSleep()">💤 Sleep</button>
+        </div>
+
+        <div class="message" id="message">Welcome! Take care of your virtual pet Buddy!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
